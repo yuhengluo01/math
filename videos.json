@@ -142,6 +142,19 @@
         "3D科普"
       ],
       "date": "2026-12-12"
+    },
+    {
+      "id": "2026-12-12-chessboard-wheat-geometric-series",
+      "file": "videos/2026-12-12-chessboard-wheat-geometric-series.mp4",
+      "cover": "covers/2026-12-12-chessboard-wheat-geometric-series.jpg",
+      "title": "棋盘放麦粒，国王赔得起吗？3分钟看懂等比数列求和",
+      "caption": "第1格1粒，往后每格翻倍，放满64格要多少麦子？2⁶⁴−1粒，总重7000多亿吨，是全球小麦年产量的近千倍！错位相减法推出Sₙ=a₁(1−qⁿ)/(1−q)，q=1时要单独算；反过来1+½+¼+…加无穷多次，却永远到不了2。消息转发、例题S₅=93，高二等比数列前n项和一次看懂。评论区：1+2+4+…+2⁹等于多少？",
+      "tags": [
+        "等比数列",
+        "高中数学",
+        "3D科普"
+      ],
+      "date": "2026-12-12"
     }
   ]
 }
